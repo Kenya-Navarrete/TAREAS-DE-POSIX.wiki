@@ -2,7 +2,7 @@
 
 Esta herramienta poderosa nos servirá para desarrollar, para almacenar, gestionar y compartir código. Y también son una herramienta valiosa que puede ser utilizada para realizar un seguimiento de la actividad, solucionar problemas, mejorar la seguridad y realizar auditorías.
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.linuxadictos.com%2Fmejores-lenguajes-programacion-desarrolladores-linux.html&psig=AOvVaw3ZqosVxCL7UtxC2Jc0fglu&ust=1708802286039000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCPCdld-WwoQDFQAAAAAdAAAAABAE)
+![.](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.linuxadictos.com%2Fmejores-lenguajes-programacion-desarrolladores-linux.html&psig=AOvVaw3ZqosVxCL7UtxC2Jc0fglu&ust=1708802286039000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCPCdld-WwoQDFQAAAAAdAAAAABAE)
 
 📖Introducción a los Sistemas POSIX. (15 & 17/01/2024)
 
