@@ -16,6 +16,17 @@ BASH, que significa "Bourne Again Shell", es un intérprete de comandos y un len
 ***
 Los scripts son archivos de texto que contienen una serie de instrucciones o comandos que se ejecutan secuencialmente para realizar una tarea específica en un sistema informático. Estas instrucciones pueden estar escritas en un lenguaje de scripting como BASH, Python, Perl, PowerShell, entre otros. Los scripts son una herramienta poderosa que se puede utilizar para automatizar tareas, interactuar con el sistema operativo y personalizar el entorno de trabajo. Los scripts pueden ser escritos en diferentes lenguajes de programación y ofrecen una amplia variedad de beneficios para los usuarios.
 
+🖇️🔎INVESTIGACION.
+> ***
+Un script es un conjunto de instrucciones o comandos que se utilizan para realizar una tarea específica o para automatizar una serie de acciones. Los scripts son secuencias de comandos que pueden ser interpretadas o ejecutadas por un intérprete o un entorno de ejecución adecuado. Los scripts pueden escribirse en diferentes lenguajes de programación, como Python, JavaScript, Bash, Perl, entre otros. Cada uno de estos lenguajes tiene sus propias sintaxis y características, pero todos ellos permiten la creación de scripts para realizar diversas tareas.
+
+📂Los scripts son útiles en una amplia variedad de contextos, incluyendo:
+
+* **Automatización de tareas repetitivas:** Los scripts pueden utilizarse para automatizar tareas que deben realizarse de manera regular, como el procesamiento de archivos, la gestión de bases de datos, el mantenimiento del sistema, entre otros.
+* **Configuración del sistema:** Los scripts son comúnmente utilizados para configurar y personalizar sistemas informáticos, tanto a nivel de software como de hardware.
+* **Desarrollo de software:** En el desarrollo de software, los scripts pueden utilizarse para realizar pruebas automatizadas, procesar datos, generar informes, entre otras tareas relacionadas con el ciclo de vida del software.
+* **Administración de servidores:** Los administradores de sistemas utilizan scripts para administrar y mantener servidores, realizar copias de seguridad, monitorear el rendimiento del sistema, entre otras tareas.
+
 📖PERMISOS.  (05 & 07/02/2024)
 ***
 En el contexto de los sistemas operativos basados en Unix y Linux, los permisos se refieren a los derechos de acceso que se otorgan a los usuarios y grupos sobre archivos y directorios. Estos permisos determinan quién puede leer, escribir o ejecutar un archivo o directorio. Hay tres tipos de permisos principales en Unix/Linux:
@@ -41,3 +52,8 @@ En Bash, los permisos se aplican a archivos y directorios utilizando el comando 
 * Establecer permisos de ejecución para todos (usuario propietario, grupo y otros): `chmod +x script.sh`. Esto otorga permisos de ejecución al script script.sh para todos los usuarios.
 * Quitar permiso de escritura al propietario: `chmod u-w archivo.txt`. Esto quita el permiso de escritura al propietario del archivo archivo.txt.
 * Establecer permisos en formato octal: `chmod 755 script.sh`. Esto establece permisos de lectura, escritura y ejecución para el propietario del archivo (7), y permisos de lectura y ejecución para el grupo y otros (5).
+
+📖TUBERIAS.  (19/02/2024)
+***
+Las tuberías, representadas por el símbolo `|` pipe son una característica poderosa que te permite combinar la salida de un comando con la entrada de otro. Esto significa que puedes tomar el resultado de un comando y pasarlo como entrada a otro comando, permitiendo así la creación de cadenas de comandos complejas y potentes. 
+`cat archivo.txt | grep "patrón" | sort | uniq`
